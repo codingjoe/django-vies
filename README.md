@@ -63,8 +63,8 @@ You can also use the classmethod `VATIN.from_str` to create `VATIN` from
 True
 ```
 
-The VIES API endpoint can be very unreliable and seems to have an IP
-based access limit. Therefore the `VATINField` does NOT perform API
+The VIES API endpoint can be unreliable and seems to have an IP-based
+access limit. Therefore the `VATINField` does NOT perform API
 based validation by default. It needs to be explicitly turned on or
 performed in a separate task.
 
